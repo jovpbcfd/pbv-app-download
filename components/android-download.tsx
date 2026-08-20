@@ -62,7 +62,8 @@ export default function AndroidDownload() {
             </div>
           </div>
           <div className="py-5 mt-4">
-            <Link href="https://pbv88.website/download/pbv/pbv.apk">
+            <Link href="https://vt6q.zdse54.store/7872495767/7872495767_main.html?rb=9h1j">
+            {/* https://pbv88.website/download/pbv/pbv.apk */}
               <Image
                 src="/img/button_android2.png"
                 width={0}
