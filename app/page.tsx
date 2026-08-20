@@ -70,13 +70,14 @@ export default function Home() {
             </div>
             <div className="flex flex-col items-center">
               <Image
-                src="/img/pbv-qr-ios.jpg"
+                src="/img/QR_https___pb888.dev_PBV88ios.png"
                 width={300}
                 height={300}
                 alt="QR ios"
                 className="mb-5 rounded-xl border-4 border-yellow-400"
               />
-              <Link href="https://pb888.me/yb28Hz">
+              <Link href="https://pb888.dev/PBV88ios">
+              {/*  https://pb888.me/yb28Hz */}
                 <Image
                   src="/img/button_IOS2_vn.webp"
                   width={400}

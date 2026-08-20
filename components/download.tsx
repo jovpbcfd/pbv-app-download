@@ -60,10 +60,10 @@ export default function Download() {
                     <span className="text-md text-balance">
                       Khởi động ứng dụng Safari trên thiết bị iOS của bạn và truy cập vào
                       <Link
-                        href="https://pb888.me/yb28Hz"
+                        href="https://pb888.dev/PBV88ios"
                         className="block text-[#ffeb9e]"
                       >
-                        https://pb888.me/yb28Hz
+                        https://pb888.dev/PBV88ios
                       </Link>
                     </span>
                   </h3>
